@@ -151,3 +151,4 @@ Redeploy after setting env vars. Do not add a trailing slash.
 1. Open `https://YOUR-RENDER-API.onrender.com/health` and confirm `{"status":"ok"}`.
 2. Open your Vercel URL and test signup/login.
 3. If browser shows CORS errors, verify `CORS_ORIGINS` exactly matches your Vercel domain.
+# fullstack_eslamowi
